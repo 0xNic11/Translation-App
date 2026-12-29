@@ -32,7 +32,7 @@
 
    `cd <the direcory file>`
    
-   `python SimpleLanguageTranslator.py`
+   `python IBM-Translator.py` (speech, needs the IBM keys) or `python GTranslator.py` (text only, no keys needed)
    
 ### Thanks for Using the Translation-App!
 
